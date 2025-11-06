@@ -1,0 +1,5 @@
+{
+  "name": "adboost backup",
+  "description": "An AI-powered micro-SaaS platform to research, compare, and generate high-performing ad campaigns. It features ad copy and image generation, image analysis, and an AI chatbot for assistance.",
+  "requestFramePermissions": []
+}
